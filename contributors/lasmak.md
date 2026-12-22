@@ -3,3 +3,4 @@
 - **Никнейм:** lasmak
 - **Интересы:** 1С
 - **Цель:** Программировать
+dadadadsadadadasdadadadadscxasdwdfascs
